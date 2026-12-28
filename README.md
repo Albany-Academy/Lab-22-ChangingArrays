@@ -1,71 +1,62 @@
-# Lab-24-ChangingArrays
-# NumberArrays Class Assignment
+# Lab 24: `NumberArrays`
 
-## Overview
 The goal of this assignment is to create a class called `NumberArrays` that operates on an integer array and implements various methods to manipulate and analyze the array. Below are the detailed specifications for the class and its methods.
-
----
 
 ## Class Structure
 
 ### Instance Variable
-- `int[] array`: An integer array representing the data structure for the class.
+* `int[] array` — An integer array representing the data structure for the class.
 
----
-
-## Constructor
-
-### `public NumberArrays(int size)`
-- Initializes the `array` instance variable with a length of `size`.
-- Each element in the array should be a random integer between 0 and 100 (inclusive).
-
----
+### Constructors
+* `public NumberArrays(int size)`
+  * Initializes the `array` instance variable with a length of `size`.
+  * Each element in the array should be a random integer between `0` and `100` (inclusive).
+* `public NumberArrays(int[] arr)`
+  * Initializes the `array` instance variable using the provided array `arr` so you can test specific edge cases (such as ties, duplicates, all-even values, or sorted sequences).
 
 ## Methods
 
-### `public boolean atLeastOneOdd()`
-- **Description**: Determines if there is at least one odd number in the array.
-- **Return Type**: `boolean`
-  - **Postcondition**: Returns `true` if at least one odd number exists, otherwise `false`.
+* `public boolean atLeastOneOdd()`
+  * **Description:** Determines if there is at least one odd number in the array.
+  * **Return Type:** `boolean`
+  * **Postcondition:** Returns `true` if at least one odd number exists; otherwise returns `false`.
 
-### `public void reverseArray()`
-- **Description**: Reverses the order of the elements in the `array`.
-- **Return Type**: `void`
-  - **Postcondition**: The original `array` is modified in-place to be in reverse order.
+* `public boolean isSorted()`
+  * **Description:** Determines whether the elements in the array are sorted in non-decreasing (ascending) order.
+  * **Return Type:** `boolean`
+  * **Postcondition:** Returns `true` if every element is less than or equal to the element that immediately follows it (`array[i] <= array[i + 1]`); otherwise returns `false`. *(Arrays with 0 or 1 elements return `true`.)*
 
-### `public void shiftRight()`
-- **Description**: Shifts each element in the `array` one position to the right. The last element wraps around to the first position.
-- **Return Type**: `void`
-  - **Postcondition**: The original `array` is modified in-place to reflect the shifted values.
+* `public void reverseArray()`
+  * **Description:** Reverses the order of the elements in the array.
+  * **Return Type:** `void`
+  * **Postcondition:** The original array is modified in-place to be in reverse order.
 
-### `public void shiftLeft()`
-- **Description**: Shifts each element in the `array` one position to the left. The first element wraps around to the last position.
-- **Return Type**: `void`
-  - **Postcondition**: The original `array` is modified in-place to reflect the shifted values.
+* `public void shiftRight()`
+  * **Description:** Shifts each element in the array one position to the right. The last element wraps around to the first position.
+  * **Return Type:** `void`
+  * **Postcondition:** The original array is modified in-place to reflect the shifted values.
 
-### `public boolean duplicate()`
-- **Description**: Determines if there are any duplicate values in the `array`.
-- **Return Type**: `boolean`
-  - **Postcondition**: Returns `true` if duplicate values exist, otherwise `false`.
+* `public void shiftLeft()`
+  * **Description:** Shifts each element in the array one position to the left. The first element wraps around to the last position.
+  * **Return Type:** `void`
+  * **Postcondition:** The original array is modified in-place to reflect the shifted values.
 
-### `public int mode()`
-- **Description**: Finds the mode of the `array`, which is the number that appears most frequently. If there are multiple modes, returns the smallest.
-- **Return Type**: `int`
-  - **Postcondition**: Returns the mode of the `array`; that is, the number that occurs most frequently.  If there are multiple modes, return the smallest.
-  
-  ( Note: this requires a multi-counter tally solution as discussed in class.  )
+* `public boolean duplicate()`
+  * **Description:** Determines if there are any duplicate values in the array.
+  * **Return Type:** `boolean`
+  * **Postcondition:** Returns `true` if duplicate values exist; otherwise returns `false`.
 
----
-Note - the headers have been provided for you above.  No documentation will be required for this lab.
----
+* `public int mode()`
+  * **Description:** Finds the mode of the array, which is the number that appears most frequently. If there are multiple modes, returns the smallest.
+  * **Return Type:** `int`
+  * **Postcondition:** Returns the mode of the array; if there is a tie, returns the smallest value. *(Note: This requires a multi-counter tally solution as discussed in class.)*
+
+> **Note:** The headers have been provided for you above. No documentation will be required for this lab.
 
 ## Testing
-- Write tests to validate the functionality of each method. *You might even come up with a different constructor in order to test different cases.
-- Ensure the methods are tested thoroughly before submission.
-- Evidence of your tests will be a component of your grade. (Show evidence of your tests in the main method.)
-- Your class will be graded using a tester program.
-
----
+* Write tests in your `main` method to validate the functionality of each method using **both** constructors—use `NumberArrays(int size)` for random arrays and `NumberArrays(int[] arr)` to test specific edge cases (e.g., no odds, already sorted, ties for mode, no duplicates).
+* Evidence of your tests will be a component of your grade.
+* Your class will be graded using a tester program.
 
 ## Submission Instructions
-Submit the `NumberArrays` class implementation along with your tester code. Ensure all methods are documented as required.
+Submit the `NumberArrays` class implementation along with your tester code.
