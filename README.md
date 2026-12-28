@@ -1,4 +1,4 @@
-# Lab 24: `ChangingArrays`
+# Lab 22: `ChangingArrays`
 
 The goal of this assignment is to create a class called `NumberArrays` that operates on an integer array and implements various methods to manipulate and analyze the array. Below are the detailed specifications for the class and its methods.
 
